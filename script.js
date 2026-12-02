@@ -19,6 +19,8 @@
     $("lotes").append(li);
   });
 
+  document.querySelector(".lots").hidden = lotes.length < 2;
+
   const botao = $("comprar");
   if (encerrado) {
     $("preco").textContent = "Encerrado";
