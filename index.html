@@ -6,56 +6,63 @@
 <title>Ponto Final: termine o que você começou</title>
 <meta name="description" content="Três noites ao vivo para escolher um projeto parado e montar um plano simples para terminar.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#06363d">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2306363d'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ffc629'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#1b2747">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b2747'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23c9882b'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<p class="demo">Página de demonstração. O evento, as pessoas e os preços são fictícios.</p>
+<p class="demo">Página de demonstração. O evento, os depoimentos e os preços são fictícios.</p>
 
+<!-- AIDA: Atenção -->
 <header class="hero">
   <nav class="wrap nav" aria-label="Principal">
     <a class="brand" href="#">Ponto Final<i aria-hidden="true"></i></a>
-    <a class="nav-link" href="#ingresso">Ver ingresso</a>
+    <a class="nav-link" href="#ingresso">Garantir meu ingresso</a>
   </nav>
   <div class="wrap hero-grid">
     <div>
-      <h1>Termine o que você começou.</h1>
-      <p class="lead">Em três noites ao vivo, você escolhe um projeto parado, descobre por que parou e sai com um plano de 21 dias para terminar.</p>
+      <h1>Você não precisa começar de novo. Precisa terminar.</h1>
+      <p class="lead">Para quem tem mil ideias e quase nenhuma terminada: em três noites ao vivo, você tira um projeto da gaveta e monta um plano de 21 dias para terminar.</p>
       <a class="btn" href="#ingresso">Garantir meu ingresso</a>
-      <p class="when">26, 27 e 28 de janeiro de 2027, às 20h (horário de Brasília). Online, pelo Zoom.</p>
+      <p class="when">26, 27 e 28 de janeiro de 2027, às 20h (horário de Brasília). Online, pelo Zoom. <span id="preco-hero"></span></p>
     </div>
+    <img class="hero-photo" src="img/maria.webp" width="1300" height="1452" alt="Maria, apresentadora do Ponto Final" fetchpriority="high">
+  </div>
+</header>
+
+<main id="conteudo">
+  <!-- AIDA: Interesse -->
+  <section class="wrap story">
+    <h2>Começar é fácil. O difícil é a terceira semana.</h2>
+    <div class="prose">
+      <p>No começo, tudo anda. Você compra o caderno, baixa o aplicativo e conta para os amigos.</p>
+      <p>Aí vem uma semana ruim. Você falha um dia, depois dois. Voltar dá vergonha, e então aparece uma ideia nova, bem mais divertida.</p>
+      <p>Muitas vezes, não é preguiça. Falta um plano que funcione também nos dias ruins.</p>
+      <p class="strong">No Ponto Final, você escolhe um só projeto, encontra o ponto em que costuma parar e prepara a volta antes da próxima semana ruim.</p>
+    </div>
+  </section>
+
+  <section class="wrap pick">
     <fieldset class="stops">
       <legend>O que você deixou pela metade?</legend>
       <label style="--p:38%"><input type="radio" name="projeto" value="Aprender inglês"><span>Aprender inglês</span><small>parou na lição 12</small></label>
       <label style="--p:22%"><input type="radio" name="projeto" value="Voltar a treinar"><span>Voltar a treinar</span><small>parou na 3ª semana</small></label>
       <label style="--p:64%"><input type="radio" name="projeto" value="Acabar o curso"><span>Acabar o curso</span><small>parou no módulo 5</small></label>
-      <label style="--p:15%"><input type="radio" name="projeto" value="Guardar dinheiro"><span>Guardar dinheiro</span><small>parou em fevereiro</small></label>
+      <label style="--p:15%"><input type="radio" name="projeto" value="Abrir o novo negócio"><span>Abrir o novo negócio</span><small>parou no plano inicial</small></label>
       <label style="--p:50%"><input type="radio" name="projeto" value="Escrever o livro"><span>Escrever o livro</span><small>parou no capítulo 4</small></label>
       <p class="stops-note" aria-live="polite" id="nota">Escolha um. Ele vai aparecer no seu ingresso.</p>
     </fieldset>
-  </div>
-</header>
-
-<main id="conteudo">
-  <section class="wrap story">
-    <h2>Começar é fácil. O difícil é a terceira semana.</h2>
-    <div class="prose">
-      <p>Você começa animado. Compra o caderno, baixa o aplicativo, conta para os amigos.</p>
-      <p>Aí vem uma semana ruim. Você falha um dia, depois dois. Voltar dá vergonha, e então aparece uma ideia nova, bem mais divertida.</p>
-      <p>Muita gente chama isso de preguiça. Mas, muitas vezes, o que falta é um plano que funcione também nos dias ruins.</p>
-      <p class="strong">No Ponto Final, você monta esse plano com a gente, ao vivo.</p>
-    </div>
   </section>
 
+  <!-- AIDA: Desejo -->
   <section class="nights">
     <div class="wrap">
-      <h2>Três noites, um projeto</h2>
+      <h2>Da gaveta ao plano pronto em três noites</h2>
       <ol>
-        <li><time datetime="2027-01-26">Terça, 26 de janeiro</time><h3>Escolher</h3><p>Você lista tudo o que está parado e fica com um só projeto. O resto ganha uma decisão: depois ou nunca.</p><p class="out">Você sai com: um projeto e uma data para terminar.</p></li>
-        <li><time datetime="2027-01-27">Quarta, 27 de janeiro</time><h3>Destravar</h3><p>Você descobre em que ponto costuma parar e prepara uma versão mínima da tarefa para os dias difíceis.</p><p class="out">Você sai com: seu plano para dias ruins.</p></li>
-        <li><time datetime="2027-01-28">Quinta, 28 de janeiro</time><h3>Terminar</h3><p>Você divide o que falta em passos pequenos e coloca cada um no calendário.</p><p class="out">Você sai com: seu plano de 21 dias.</p></li>
+        <li><time datetime="2027-01-26">Terça, 26 de janeiro</time><h3>Escolher</h3><p>Você lista tudo o que está parado e fica com um só projeto. O resto ganha uma decisão: depois ou nunca.</p><p class="out">Você para de se dividir: sai com um projeto e uma data para terminar.</p></li>
+        <li><time datetime="2027-01-27">Quarta, 27 de janeiro</time><h3>Destravar</h3><p>Você descobre em que ponto costuma parar e prepara uma versão mínima da tarefa para os dias difíceis.</p><p class="out">Você não volta ao zero quando falha: sai com um plano para dias ruins.</p></li>
+        <li><time datetime="2027-01-28">Quinta, 28 de janeiro</time><h3>Terminar</h3><p>Você divide o que falta em passos pequenos e coloca cada um no calendário.</p><p class="out">Você sabe o que fazer amanhã: sai com seu plano de 21 dias.</p></li>
       </ol>
       <p class="honest">No fim da terceira noite, vamos apresentar um programa pago de acompanhamento. Participar é opcional, e o plano de 21 dias é seu de qualquer forma.</p>
     </div>
@@ -66,14 +73,20 @@
     <div><h2>Não é para você se…</h2><ul><li>Você procura resultado sem esforço.</li><li>Você quer tocar dez projetos ao mesmo tempo.</li><li>Você precisa de terapia ou tratamento. O evento não substitui um profissional de saúde.</li></ul></div>
   </section>
 
+  <section class="wrap doubts">
+    <h2>Feito para agendas cheias</h2>
+    <dl>
+      <div><dt>Pouco tempo?</dt><dd>Depois do evento, seu plano pode começar com 10 minutos por dia.</dd></div>
+      <div><dt>Não pode ir ao vivo?</dt><dd>As gravações ficam disponíveis por 30 dias.</dd></div>
+      <div><dt>Medo de não gostar?</dt><dd>Peça seu dinheiro de volta até o fim da segunda noite.</dd></div>
+    </dl>
+  </section>
+
   <section class="wrap host">
-    <div class="portrait" aria-hidden="true"><span>HD</span></div>
+    <h2>Maria conduz as três noites</h2>
     <div class="prose">
-      <h2>Quem apresenta: Helena Duarte</h2>
-      <p>Helena trancou duas faculdades, abandonou três blogs e começou a aprender violão quatro vezes.</p>
-      <p>Aos 34 anos, ela fez uma regra: só começar algo novo depois de terminar algo velho. Com ela, acabou a faculdade e publicou seu primeiro livro.</p>
-      <p>Hoje, Helena ensina esse método a quem cansou de recomeçar.</p>
-      <p class="tag">Personagem fictícia</p>
+      <p>Ao vivo, Maria guia cada exercício e responde às suas dúvidas.</p>
+      <p>Você não só assiste: monta seu plano durante o encontro.</p>
     </div>
   </section>
 
@@ -89,15 +102,16 @@
     </div>
   </section>
 
+  <!-- AIDA: Ação -->
   <section class="offer" id="ingresso">
     <div class="wrap offer-grid">
       <div>
-        <h2>Seu ingresso para as três noites</h2>
+        <h2>Garanta suas três noites para terminar</h2>
         <ul class="includes">
-          <li>3 aulas ao vivo, de 90 minutos cada</li>
-          <li>Caderno de exercícios em PDF</li>
-          <li>Modelo do plano de 21 dias</li>
-          <li>Gravações por 30 dias</li>
+          <li>3 aulas ao vivo de 90 minutos, para montar o plano com ajuda</li>
+          <li>Caderno em PDF, para decidir sem se perder</li>
+          <li>Modelo do plano de 21 dias, pronto para preencher</li>
+          <li>Gravações por 30 dias, para rever no seu horário</li>
           <li>Bônus: aula gravada “Como dizer não a ideias novas”</li>
         </ul>
         <div class="lots"><h3>Preço por lote</h3><ul id="lotes"></ul></div>
@@ -107,6 +121,7 @@
         <div class="ticket-bottom">
           <p class="price" id="preco">R$ 27</p><p id="prazo"></p>
           <button class="btn" id="comprar" type="button">Garantir meu ingresso</button>
+          <p class="fine">Na próxima página, você faz o pagamento. Depois, recebe o acesso por e-mail.</p>
           <p class="fine">Garantia: peça seu dinheiro de volta até o fim da segunda noite. O prazo legal de 7 dias após a compra também vale.</p>
         </div>
       </div>

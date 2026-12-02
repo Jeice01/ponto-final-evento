@@ -1,6 +1,13 @@
 # Ponto Final
 
-Página de vendas de exemplo para um lançamento pago de desenvolvimento pessoal. O evento, as pessoas, os depoimentos e os preços são fictícios.
+Página de vendas de exemplo para um lançamento pago de desenvolvimento pessoal. O evento, os depoimentos e os preços são fictícios.
+
+## Método AIDA
+
+- **Atenção:** título, promessa e foto da Maria.
+- **Interesse:** por que as pessoas param na terceira semana e lista de projetos parados.
+- **Desejo:** resultado de cada noite, objeções, apresentadora e depoimentos de exemplo.
+- **Ação:** ingresso, garantia, perguntas e botão único "Garantir meu ingresso".
 
 ## Ver a página
 
@@ -14,4 +21,4 @@ Abra `index.html` no navegador. Não precisa instalar nada.
 4. Adicione os termos de uso e a política de privacidade.
 5. Remova a faixa amarela de demonstração, os avisos de exemplo e a linha `noindex` de `index.html`.
 
-As fontes Gabarito e Atkinson Hyperlegible Next usam a licença SIL Open Font License.
+A fonte Hanken Grotesk usa a licença SIL Open Font License.

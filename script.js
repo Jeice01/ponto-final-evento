@@ -29,6 +29,7 @@
     const l = lotes[atual];
     const prox = lotes[atual + 1];
     $("preco").textContent = `R$ ${l.preco}`;
+    $("preco-hero").textContent = `Ingresso a R$ ${l.preco} até ${dia(l.ate)}.`;
     $("prazo").textContent = `${l.nome}, até ${dia(l.ate)}.` + (prox ? ` Depois, R$ ${prox.preco}.` : "");
   }
 
