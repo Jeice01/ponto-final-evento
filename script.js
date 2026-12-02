@@ -36,8 +36,16 @@
   }
 
   botao.addEventListener("click", () => {
-    if (checkoutUrl) location.href = checkoutUrl;
-    else $("aviso").showModal();
+    if (checkoutUrl) { location.href = checkoutUrl; return; }
+    // Sem link: só simula o clique.
+    const texto = botao.textContent;
+    botao.textContent = "Abrindo...";
+    botao.disabled = true;
+    setTimeout(() => {
+      botao.textContent = texto;
+      botao.disabled = false;
+      $("aviso").showModal();
+    }, 900);
   });
   // Clique fora fecha o aviso em navegadores sem suporte a "closedby".
   if (!("closedBy" in HTMLDialogElement.prototype)) {
