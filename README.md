@@ -5,9 +5,9 @@ Página de vendas de exemplo para um lançamento pago de desenvolvimento pessoal
 ## Método AIDA
 
 - **Atenção:** título, promessa e foto da Maria.
-- **Interesse:** por que as pessoas param na terceira semana e lista de projetos parados.
-- **Desejo:** resultado de cada noite, objeções, apresentadora e depoimentos de exemplo.
-- **Ação:** ingresso, garantia, perguntas e botão único "Garantir meu ingresso".
+- **Interesse:** projetos parados, o problema e os erros comuns.
+- **Desejo:** histórias de exemplo, aprendizados e cronograma.
+- **Ação:** preço, garantia, perguntas e botão "Garantir meu ingresso".
 
 ## Ver a página
 
@@ -19,6 +19,6 @@ Abra `index.html` no navegador. Não precisa instalar nada.
 2. Troque os textos, os contatos e as datas do evento em `index.html`.
 3. Troque os depoimentos por textos reais e autorizados.
 4. Adicione os termos de uso e a política de privacidade.
-5. Remova a faixa amarela de demonstração, os avisos de exemplo e a linha `noindex` de `index.html`.
+5. Remova a faixa do topo de demonstração, os avisos de exemplo e a linha `noindex` de `index.html`.
 
-A fonte Hanken Grotesk usa a licença SIL Open Font License.
+As fontes Hanken Grotesk, Newsreader e Geist Mono usam a licença SIL Open Font License.

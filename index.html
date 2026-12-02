@@ -6,8 +6,8 @@
 <title>Ponto Final: termine o que você começou</title>
 <meta name="description" content="Três noites ao vivo para escolher um projeto parado e montar um plano simples para terminar.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#1b2747">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b2747'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23c9882b'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0c0a08">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c0a08'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23c9882b'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -18,131 +18,126 @@
 <header class="hero">
   <nav class="wrap nav" aria-label="Principal">
     <a class="brand" href="#">Ponto Final<i aria-hidden="true"></i></a>
-    <a class="nav-link" href="#ingresso">Garantir meu ingresso</a>
+    <span class="pill">26, 27 e 28 de janeiro | 20h</span>
   </nav>
-  <div class="wrap hero-grid">
-    <div>
-      <h1>Você não precisa começar de novo. Precisa terminar.</h1>
-      <p class="lead">Para quem tem mil ideias e quase nenhuma terminada: em três noites ao vivo, você tira um projeto da gaveta e monta um plano de 21 dias para terminar.</p>
-      <a class="btn" href="#ingresso">Garantir meu ingresso</a>
-      <p class="when">26, 27 e 28 de janeiro de 2027, às 20h (horário de Brasília). Online, pelo Zoom. <span id="preco-hero"></span></p>
-    </div>
-    <img class="hero-photo" src="img/maria.webp" width="1300" height="1452" alt="Maria, apresentadora do Ponto Final" fetchpriority="high">
+  <img class="hero-photo" src="img/maria.webp" width="1300" height="1452" alt="Maria, apresentadora do Ponto Final" fetchpriority="high">
+  <div class="wrap hero-text">
+    <h1>Você não precisa começar de novo. Precisa terminar.</h1>
+    <p class="lead">Em três noites ao vivo com Maria, você tira um projeto da gaveta e monta um plano de 21 dias para terminar.</p>
+    <a class="btn" href="#ingresso">Garantir meu ingresso</a>
+    <p class="when">Online, pelo Zoom, no horário de Brasília. <span id="preco-hero"></span></p>
   </div>
+  <ul class="wrap facts"><li>3 noites ao vivo</li><li>1 projeto escolhido</li><li>Plano de 21 dias</li></ul>
 </header>
 
 <main id="conteudo">
   <!-- AIDA: Interesse -->
-  <section class="wrap story">
-    <h2>Começar é fácil. O difícil é a terceira semana.</h2>
-    <div class="prose">
-      <p>No começo, tudo anda. Você compra o caderno, baixa o aplicativo e conta para os amigos.</p>
-      <p>Aí vem uma semana ruim. Você falha um dia, depois dois. Voltar dá vergonha, e então aparece uma ideia nova, bem mais divertida.</p>
-      <p>Muitas vezes, não é preguiça. Falta um plano que funcione também nos dias ruins.</p>
-      <p class="strong">No Ponto Final, você escolhe um só projeto, encontra o ponto em que costuma parar e prepara a volta antes da próxima semana ruim.</p>
-    </div>
-  </section>
-
-  <section class="wrap pick">
+  <section class="pick">
     <fieldset class="stops">
       <legend>O que você deixou pela metade?</legend>
-      <label style="--p:38%"><input type="radio" name="projeto" value="Aprender inglês"><span>Aprender inglês</span><small>parou na lição 12</small></label>
-      <label style="--p:22%"><input type="radio" name="projeto" value="Voltar a treinar"><span>Voltar a treinar</span><small>parou na 3ª semana</small></label>
-      <label style="--p:64%"><input type="radio" name="projeto" value="Acabar o curso"><span>Acabar o curso</span><small>parou no módulo 5</small></label>
-      <label style="--p:15%"><input type="radio" name="projeto" value="Abrir o novo negócio"><span>Abrir o novo negócio</span><small>parou no plano inicial</small></label>
-      <label style="--p:50%"><input type="radio" name="projeto" value="Escrever o livro"><span>Escrever o livro</span><small>parou no capítulo 4</small></label>
+      <div class="rail">
+      <label style="--p:38%"><input type="radio" name="projeto" value="Aprender inglês"><span>Aprender inglês</span><small>parou na lição 12</small><i aria-hidden="true"></i></label>
+      <label style="--p:22%"><input type="radio" name="projeto" value="Voltar a treinar"><span>Voltar a treinar</span><small>parou na 3ª semana</small><i aria-hidden="true"></i></label>
+      <label style="--p:64%"><input type="radio" name="projeto" value="Acabar o curso"><span>Acabar o curso</span><small>parou no módulo 5</small><i aria-hidden="true"></i></label>
+      <label style="--p:15%"><input type="radio" name="projeto" value="Abrir o novo negócio"><span>Abrir o novo negócio</span><small>parou no plano inicial</small><i aria-hidden="true"></i></label>
+      <label style="--p:50%"><input type="radio" name="projeto" value="Escrever o livro"><span>Escrever o livro</span><small>parou no capítulo 4</small><i aria-hidden="true"></i></label>
+      </div>
       <p class="stops-note" aria-live="polite" id="nota">Escolha um. Ele vai aparecer no seu ingresso.</p>
     </fieldset>
   </section>
 
+  <section class="light statement"><div class="wrap"><h2>Começar é fácil. <span>O difícil é a terceira semana, quando a animação acaba. Como terminar mesmo assim?</span></h2></div></section>
+
+  <section class="stack">
+    <div class="wrap">
+      <article><h3>Escolha</h3><ul><li>Um projeto por vez</li><li>Uma data para terminar</li><li>Menos culpa pelo que ficou de fora</li></ul></article>
+      <article><h3>Plano</h3><ul><li>Passos pequenos e claros</li><li>Horários reais na agenda</li><li>Uma versão mínima para dias ruins</li></ul></article>
+      <article><h3>Rotina</h3><ul><li>A partir de 10 minutos por dia</li><li>Falhar um dia não zera tudo</li><li>O próximo passo já está escrito</li></ul></article>
+      <article><h3>Ponto final</h3><ul><li>Mais projetos prontos</li><li>Menos recomeços</li></ul></article>
+    </div>
+  </section>
+
+  <section class="light fail"><div class="wrap split">
+    <h2>Mas você pode parar de novo se:</h2>
+    <ul><li>Tocar vários projetos ao mesmo tempo.</li><li>Esperar a vontade voltar.</li><li>Fazer um plano que só funciona em dias bons.</li><li>Não decidir o que significa terminar.</li><li>Desistir depois do primeiro dia perdido.</li></ul>
+  </div></section>
+
   <!-- AIDA: Desejo -->
-  <section class="nights">
-    <div class="wrap">
-      <h2>Da gaveta ao plano pronto em três noites</h2>
-      <ol>
-        <li><time datetime="2027-01-26">Terça, 26 de janeiro</time><h3>Escolher</h3><p>Você lista tudo o que está parado e fica com um só projeto. O resto ganha uma decisão: depois ou nunca.</p><p class="out">Você para de se dividir: sai com um projeto e uma data para terminar.</p></li>
-        <li><time datetime="2027-01-27">Quarta, 27 de janeiro</time><h3>Destravar</h3><p>Você descobre em que ponto costuma parar e prepara uma versão mínima da tarefa para os dias difíceis.</p><p class="out">Você não volta ao zero quando falha: sai com um plano para dias ruins.</p></li>
-        <li><time datetime="2027-01-28">Quinta, 28 de janeiro</time><h3>Terminar</h3><p>Você divide o que falta em passos pequenos e coloca cada um no calendário.</p><p class="out">Você sabe o que fazer amanhã: sai com seu plano de 21 dias.</p></li>
-      </ol>
-      <p class="honest">No fim da terceira noite, vamos apresentar um programa pago de acompanhamento. Participar é opcional, e o plano de 21 dias é seu de qualquer forma.</p>
+  <section class="light voices"><div class="wrap">
+    <h2>Histórias <span>de exemplo</span></h2>
+    <p>Troque por depoimentos reais e autorizados antes de vender.</p>
+    <div class="quotes">
+      <figure><blockquote>“Meu TCC estava parado havia um ano. Escolhi só ele e entreguei no mês seguinte.”</blockquote><figcaption>Marina, 27 anos (exemplo)</figcaption></figure>
+      <figure><blockquote>“O plano para dias ruins mudou tudo. Faço dez minutos e não perco o ritmo.”</blockquote><figcaption>Caio, 35 anos (exemplo)</figcaption></figure>
+      <figure><blockquote>“Desisti de seis projetos sem culpa e terminei o que importava.”</blockquote><figcaption>Rosa, 49 anos (exemplo)</figcaption></figure>
     </div>
-  </section>
+  </div></section>
 
-  <section class="wrap fit">
-    <div><h2>É para você se…</h2><ul><li>Você tem boas ideias, mas poucas chegam ao fim.</li><li>Você trabalha ou estuda e tem pouco tempo livre.</li><li>Você quer um plano simples e pode dedicar três noites.</li></ul></div>
-    <div><h2>Não é para você se…</h2><ul><li>Você procura resultado sem esforço.</li><li>Você quer tocar dez projetos ao mesmo tempo.</li><li>Você precisa de terapia ou tratamento. O evento não substitui um profissional de saúde.</li></ul></div>
-  </section>
+  <section class="learn"><div class="wrap">
+    <h2>O que você vai aprender</h2>
+    <ol>
+      <li><h3>Escolher um só projeto</h3><p>Você lista tudo o que está parado e decide o que fica, o que espera e o que sai da lista.</p></li>
+      <li><h3>Definir o que é terminar</h3><p>Você escreve o resultado final em uma frase e marca uma data.</p></li>
+      <li><h3>Achar seu ponto de parada</h3><p>Você descobre em que momento costuma desistir e o que acontece antes.</p></li>
+      <li><h3>Criar o plano para dias ruins</h3><p>Você prepara uma versão de 10 minutos da tarefa para não voltar ao zero.</p></li>
+      <li><h3>Dividir o que falta</h3><p>Você quebra o projeto em passos pequenos, sem dúvida sobre o próximo.</p></li>
+      <li><h3>Proteger seu tempo</h3><p>Você reserva horários reais na agenda e aprende a dizer não.</p></li>
+      <li><h3>Montar os 21 dias</h3><p>Você sai com cada passo no calendário e sabe o que fazer amanhã.</p></li>
+    </ol>
+  </div></section>
 
-  <section class="wrap doubts">
-    <h2>Feito para agendas cheias</h2>
-    <dl>
-      <div><dt>Pouco tempo?</dt><dd>Depois do evento, seu plano pode começar com 10 minutos por dia.</dd></div>
-      <div><dt>Não pode ir ao vivo?</dt><dd>As gravações ficam disponíveis por 30 dias.</dd></div>
-      <div><dt>Medo de não gostar?</dt><dd>Peça seu dinheiro de volta até o fim da segunda noite.</dd></div>
-    </dl>
-  </section>
+  <section class="promise"><div class="wrap">
+    <h2>Você não vai só assistir. Vai sair com o plano pronto.</h2>
+    <p>Não recomendado para quem procura resultado sem esforço. O evento não substitui um profissional de saúde.</p>
+  </div></section>
 
-  <section class="wrap host">
-    <h2>Maria conduz as três noites</h2>
-    <div class="prose">
-      <p>Ao vivo, Maria guia cada exercício e responde às suas dúvidas.</p>
-      <p>Você não só assiste: monta seu plano durante o encontro.</p>
-    </div>
-  </section>
-
-  <section class="voices">
-    <div class="wrap">
-      <h2>O que as pessoas contam</h2>
-      <p>Textos de exemplo. Troque por depoimentos reais e autorizados antes de vender.</p>
-      <div class="quotes">
-        <figure><blockquote>“Meu TCC estava parado havia um ano. Escolhi só ele e entreguei no mês seguinte.”</blockquote><figcaption>Marina, 27 anos (exemplo)</figcaption></figure>
-        <figure><blockquote>“O plano para dias ruins mudou tudo. Faço dez minutos e não perco o ritmo.”</blockquote><figcaption>Caio, 35 anos (exemplo)</figcaption></figure>
-        <figure><blockquote>“Desisti de seis projetos sem culpa e terminei o que importava.”</blockquote><figcaption>Rosa, 49 anos (exemplo)</figcaption></figure>
-      </div>
-    </div>
-  </section>
+  <section class="schedule"><div class="wrap split">
+    <div><span class="pill">26, 27 e 28 de janeiro | 20h às 21h30</span><h2>Cronograma</h2><p>As três noites seguem este horário:</p></div>
+    <div class="times"><dl><div><dt>20h</dt><dd>Início e aula</dd></div><div><dt>20h30</dt><dd>Exercício guiado</dd></div><div><dt>21h</dt><dd>Perguntas e respostas</dd></div><div><dt>21h30</dt><dd>Encerramento</dd></div></dl><p>No fim da terceira noite, vamos apresentar um programa pago. Participar é opcional.</p></div>
+  </div></section>
 
   <!-- AIDA: Ação -->
-  <section class="offer" id="ingresso">
-    <div class="wrap offer-grid">
-      <div>
-        <h2>Garanta suas três noites para terminar</h2>
-        <ul class="includes">
-          <li>3 aulas ao vivo de 90 minutos, para montar o plano com ajuda</li>
-          <li>Caderno em PDF, para decidir sem se perder</li>
-          <li>Modelo do plano de 21 dias, pronto para preencher</li>
-          <li>Gravações por 30 dias, para rever no seu horário</li>
-          <li>Bônus: aula gravada “Como dizer não a ideias novas”</li>
-        </ul>
-        <div class="lots"><h3>Preço por lote</h3><ul id="lotes"></ul></div>
-      </div>
+  <section class="offer" id="ingresso"><div class="wrap">
+    <h2>Quanto custa?</h2>
+    <div class="offer-grid">
+      <div class="outside"><h3>Comprando separado:</h3><ul><li>Curso de planejamento <s>R$ 497</s></li><li>Curso de rotina <s>R$ 397</s></li><li>Mentoria em grupo <s>R$ 997</s></li></ul><p class="total">R$ 1.891</p><p class="fine">Valores de exemplo.</p></div>
       <div class="ticket">
-        <div class="ticket-top"><p>Ponto Final, 26 a 28 de janeiro</p><p class="goal">Vou terminar: <strong id="meta">meu projeto</strong></p></div>
-        <div class="ticket-bottom">
-          <p class="price" id="preco">R$ 197</p><p id="prazo"></p>
-          <button class="btn" id="comprar" type="button">Garantir meu ingresso</button>
-          <p class="fine">Na próxima página, você faz o pagamento. Depois, recebe o acesso por e-mail.</p>
-          <p class="fine">Garantia: peça seu dinheiro de volta até o fim da segunda noite. O prazo legal de 7 dias após a compra também vale.</p>
-        </div>
+        <p>Ponto Final, 26 a 28 de janeiro</p>
+        <p class="goal">Vou terminar: <strong id="meta">meu projeto</strong></p>
+        <ul class="includes"><li>3 aulas ao vivo de 90 minutos</li><li>Caderno em PDF</li><li>Modelo do plano de 21 dias</li><li>Gravações por 30 dias</li><li>Bônus: “Como dizer não a ideias novas”</li></ul>
+        <p class="price" id="preco">R$ 197</p><p id="prazo"></p>
+        <div class="lots"><h3>Preço por lote</h3><ul id="lotes"></ul></div>
+        <button class="btn" id="comprar" type="button">Garantir meu ingresso</button>
       </div>
+      <figure class="with"><img src="img/maria.webp" width="1300" height="1452" alt="" loading="lazy"><figcaption>Ao vivo com<strong>Maria</strong></figcaption></figure>
     </div>
-  </section>
+  </div></section>
 
-  <section class="wrap faq">
-    <h2>Perguntas frequentes</h2>
+  <section class="guarantee"><div class="blob"><h2>Comprei e não gostei</h2><p>Sem problema. Peça seu dinheiro de volta até o fim da segunda noite. O prazo legal de 7 dias após a compra também vale.</p></div></section>
+
+  <section class="light chart"><div class="wrap">
+    <div class="split"><h2>Cabe em uma agenda cheia?</h2><p>Some o tempo do evento e do plano mínimo. São 8 horas em menos de um mês.</p></div>
+    <dl class="bars"><div><dt>3 noites ao vivo, de 90 minutos</dt><dd style="--w:100%">4h30</dd></div><div><dt>21 dias, com 10 minutos por dia</dt><dd style="--w:77.8%">3h30</dd></div></dl>
+    <p class="fine">O plano mínimo vale para dias ruins. Seu projeto pode pedir mais tempo.</p>
+  </div></section>
+
+  <section class="moment"><div class="wrap"><h2>Como saber se é o momento?</h2><p>Se um projeto volta à sua cabeça toda semana, ele ainda importa. Se você pode dedicar três noites a ele, é um bom momento.</p></div></section>
+
+  <section class="faq"><div class="wrap faq-grid">
+    <div class="faq-photo"><h2>FAQ.</h2><img src="img/maria.webp" width="1300" height="1452" alt="" loading="lazy"><p>Ficou com dúvida? Escreva para ajuda@pontofinal.example</p></div>
     <div>
-      <details><summary>E se eu não puder assistir ao vivo?</summary><p>As gravações ficam disponíveis por 30 dias. Ao vivo, você também pode tirar dúvidas.</p></details>
-      <details><summary>Já tentei outros métodos. O que muda aqui?</summary><p>Você trabalha em um só projeto e planeja os dias ruins antes que eles cheguem. Não há garantia de resultado: o plano depende da sua prática.</p></details>
-      <details><summary>Quanto tempo preciso ter?</summary><p>São 90 minutos por noite. Depois, seu plano usa o tempo que você tem, a partir de 10 minutos por dia.</p></details>
+      <details open><summary>E se eu não puder assistir ao vivo?</summary><p>As gravações ficam disponíveis por 30 dias. Ao vivo, você também pode tirar dúvidas.</p></details>
+      <details><summary>Já tentei outros métodos. O que muda?</summary><p>Você trabalha em um só projeto e se prepara para os dias ruins. O resultado depende da sua prática.</p></details>
+      <details><summary>Quanto tempo preciso ter?</summary><p>São 90 minutos por noite. Depois, a partir de 10 minutos por dia.</p></details>
       <details><summary>Como recebo o acesso?</summary><p>O link do Zoom e o caderno chegam por e-mail depois da compra.</p></details>
-      <details><summary>Como peço reembolso?</summary><p>Mande uma mensagem para ajuda@pontofinal.example até o fim da segunda noite. Não precisa explicar o motivo.</p></details>
+      <details><summary>Como peço reembolso?</summary><p>Escreva para ajuda@pontofinal.example até o fim da segunda noite. Não precisa explicar o motivo.</p></details>
     </div>
-  </section>
+  </div></section>
 
-  <section class="final"><div class="wrap"><h2>Qual projeto você vai terminar?</h2><a class="btn" href="#ingresso">Garantir meu ingresso</a></div></section>
+  <section class="final"><div class="wrap"><h2>Daqui a um mês, o projeto pode estar na gaveta ou no calendário.</h2><a class="btn" href="#ingresso">Garantir meu ingresso</a></div></section>
 </main>
 
-<footer class="wrap"><p>Ponto Final. Contato: ajuda@pontofinal.example</p><p>WhatsApp, Instagram, termos de uso e política de privacidade: adicione os links reais antes de vender.</p></footer>
+<footer class="wrap"><p>Ponto Final. Página de demonstração.</p><p>Adicione os termos de uso e a política de privacidade antes de vender.</p></footer>
 
 <dialog id="aviso" closedby="any" aria-labelledby="aviso-t">
   <h2 id="aviso-t">Clique simulado</h2>
